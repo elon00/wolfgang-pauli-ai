@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms wolfgang_pauli_ai_curve_price_nonzero
+#print axioms wolfgang_pauli_ai_unauthorized_disburse_rejected
+#print axioms wolfgang_pauli_ai_over_reserve_disburse_rejected
+#print axioms wolfgang_pauli_ai_disburse_conserves_reserve
+end LeanVerify
